@@ -21,7 +21,7 @@
 
 Hei, jeg heter Trygve. Jeg trener omtrent hver eneste dag, og fant ingen treningsapp som klarte både styrke og løping uten abonnement. Så jeg gjorde det en utvikler gjør når han blir irritert nok: jeg lagde den selv.
 
-Løft er bygget og drevet av meg alene, fra idé og design til app, backend, nettside og App Store-skjermbilder. Over **1 700 løftere** bruker appen i dag, og brukerne stemmer selv frem hva som skal komme neste gang.
+Løft er bygget og drevet av meg alene, fra idé og design til app, backend, nettside og App Store-skjermbilder. Over **1 900 løftere** bruker appen i dag, og brukerne stemmer selv frem hva som skal komme neste gang.
 
 > [!NOTE]
 > Dette repoet er et utstillingsvindu for prosjektet. Kildekoden til appen og nettsiden ligger i private repoer av sikkerhetshensyn.
@@ -128,7 +128,7 @@ Søk etter «Løft - Treningsapp» i App Store eller Google Play, eller gå til 
 <summary><b>In English</b></summary>
 <br>
 
-**Løft** (Norwegian for "lift") is a free strength training app for iPhone and Android, used by 1,700+ lifters. Build workouts, plan your week, log sets and body weight, and train with friends. No subscription, no paywall, no ads.
+**Løft** (Norwegian for "lift") is a free strength training app for iPhone and Android, used by 1,900+ lifters. Build workouts, plan your week, log sets and body weight, and train with friends. No subscription, no paywall, no ads.
 
 I build and run it on my own: product, design, the React Native/Expo app, the Convex backend, the Next.js website and the store listings. Highlights include 1,000+ exercises with 3D animations, offline logging, a social feed and leaderboard, Apple Health, Health Connect, Garmin and Strava integrations, importers for Hevy, Strong, Lyfta and RepCount, and an MCP connector for Claude and ChatGPT.
 
